@@ -1,0 +1,1 @@
+Build api flask use help OOP concept; create var(optional) - request, get data from source,response of data - requests, jsonify and finally apply filters.
